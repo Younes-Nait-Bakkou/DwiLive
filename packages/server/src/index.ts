@@ -8,10 +8,12 @@ import { Server } from "socket.io";
 import { setupSockets } from "./sockets/index.js";
 import type { AppServer } from "./types/server.js";
 import { setupDocs } from "./docs/index.js";
+import helmet from "helmet";
 
 const app = express();
 const httpServer = createServer(app);
 
+app.use(helmet());
 app.use(express.json());
 app.use(
     cors({

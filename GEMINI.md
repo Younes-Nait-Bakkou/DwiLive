@@ -32,8 +32,9 @@ Real-time chat application built with a modern TypeScript full-stack architectur
 - [x] Backend Core Logic (Auth, Users, Conversations).
 - [x] Socket.io integration with Zod validation.
 - [x] Shared package setup.
-- [/] Frontend Initialization (Tailwind, Shadcn).
-- [ ] **ACTIVE**: Design Token Configuration (Colors, Typography, Spacing).
+- [x] Frontend Initialization (Tailwind, Shadcn).
+- [x] Design Token Configuration (Colors, Typography, Spacing).
+- [x] Architectural Restructuring (Clean Architecture + FDD).
 
 ### Phase 2: Core Features
 - [ ] Authentication Flow (Login/Register UI).
